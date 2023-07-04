@@ -1,5 +1,6 @@
 
 ****Skill Summaries****
+
 **Cloud (AWS)**
 * AWS Certified associated Architect
 * Feasibility study - Migration of E-Business Suite from on-prem to AWS Cloud
