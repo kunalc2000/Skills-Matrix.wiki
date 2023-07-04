@@ -26,6 +26,15 @@
 * Design, install and integrate oracle Fusion middleware with E-business suite on AIX and Engineered system
 * Automated R12 cloning
 
+**Utilities**
+* Batch scheduling - Unix Cron, Windows Batch Scheduler, E-Business Suite batch processes
+* Release Management, ITSM - ServiceNow
+* Monitoring - OEM, Splunk
+* Security - Tenable IO
+* Application costing - ApptIO
+* Payment System - E-Business Suite HR/Payroll, Finance (GL, AP, AR etc)
+
+
 **Programming**
 * Sqlplus, PL/SQL
 * Unix Shell
