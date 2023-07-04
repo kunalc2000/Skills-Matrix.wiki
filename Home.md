@@ -8,8 +8,14 @@
 * Integration OEM (12c) with E-Business suite, Fusion Middleware, RDBMS for monitoring, automated job scheduling,  Oracle GoldenGate, Oracle streaming etc
 
 **Business Continuity**
-* Real Application Cluster
-* Fusion middleware & R12 clustering (HA) , 
+* Real Application Cluster (RAC)
+* Fusion middleware & R12 clustering (HA), 
 * Data guard, Flashback, Oracle Streams, Advanced replication, Oracle GoldenGate
 * Backup & Recovery (tape, disk) using RMAN, 
 * DR planning and implementation.
+
+**Data Protection**
+* RMAN Backup & recovery design and implementation (Disk, TSM, HP Data Protector, Legato)
+* Data guard, Flashback
+* Data Masking
+* R12 cloning  (automated) – RAC to RAC; RAC to a single instance 
