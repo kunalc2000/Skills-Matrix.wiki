@@ -1,4 +1,3 @@
-******Welcome to Kunal Chakravorty's Skills-Matrix wiki!******
 
 ****Skill Summaries****
 **Oracle ERP**
