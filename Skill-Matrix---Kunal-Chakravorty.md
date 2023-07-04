@@ -1,5 +1,31 @@
 
 ****Skill Summaries****
+**Cloud (AWS)**
+* AWS Certified associated Architect
+* Feasibility study - Migration of E-Business Suite from on-prem to AWS Cloud
+* Application migration from on-prem to AWS cloud using EC2, ECC, HA setup using separate AZ's, S3, RDS
+
+**Utilities**
+* Batch scheduling - Unix Cron, Windows Batch Scheduler, E-Business Suite batch processes
+* Release Management, ITSM - ServiceNow
+* Monitoring - OEM, Splunk
+* Security - Tenable IO
+* Application costing - ApptIO
+* Payment System - E-Business Suite HR/Payroll, Finance (GL, AP, AR etc)
+
+**Programming**
+* Sqlplus, PL/SQL
+* Unix Shell
+* Perl
+* C
+* Fortan
+* Python 
+
+**Operating Systems**
+* RedHat, OEL Linux 5x-8x - Operations (general, application installation, WebSphere and Oracle administration)
+* Sun Solaris OS
+* AIX OS
+* OS/400 - Operations
 **Oracle ERP**
 * 12.2.7,  12.1.3, 11i (Design, implement, upgrade – HR/Payroll, Finance, Projects, OTL, manufacturing)
 * Integration of E-Business Suite with IDM, OAM, Accessgate, SOA, OBIEE, Web Content Container, Discoverer  (Fusion middleware)
@@ -26,25 +52,4 @@
 * Design, install and integrate oracle Fusion middleware with E-business suite on AIX and Engineered system
 * Automated R12 cloning
 
-**Utilities**
-* Batch scheduling - Unix Cron, Windows Batch Scheduler, E-Business Suite batch processes
-* Release Management, ITSM - ServiceNow
-* Monitoring - OEM, Splunk
-* Security - Tenable IO
-* Application costing - ApptIO
-* Payment System - E-Business Suite HR/Payroll, Finance (GL, AP, AR etc)
 
-
-**Programming**
-* Sqlplus, PL/SQL
-* Unix Shell
-* Perl
-* C
-* Fortan
-* Python 
-
-**Operating Systems**
-* RedHat, OEL Linux 5x-8x - Operations (general, application installation, WebSphere and Oracle administration)
-* Sun Solaris OS
-* AIX OS
-* OS/400 - Operations
