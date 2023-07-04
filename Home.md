@@ -19,3 +19,24 @@
 * Data guard, Flashback
 * Data Masking
 * R12 cloning  (automated) – RAC to RAC; RAC to a single instance 
+
+**Engineered System**
+* Migration of R12 and Fusion middleware from AIX to Engineered system (Exalogic, Exadata) 
+* Upgrade and migrate OBIEE from Exalogic to Exalytics
+* RMAN multichannel backup and recovery implementation using ZFS appliance
+* Design, install and integrate oracle Fusion middleware with E-business suite on AIX and Engineered system
+* Automated R12 cloning
+
+**Programming**
+* Sqlplus, PL/SQL
+* Unix Shell
+* Perl
+* C
+* Fortan
+* Python 
+
+**Operating Systems**
+* RedHat, OEL Linux 5x-8x - Operations (general, application installation, WebSphere and Oracle administration)
+* Sun Solaris OS
+* AIX OS
+* OS/400 - Operations
